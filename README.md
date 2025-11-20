@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**primeakash/primeakash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Welcome!
 
-Here are some ideas to get you started:
+### This is an alternate profile of **Nasir Hossain Akash**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+## 🚀 Visit My Main Profile
+
+All my latest work, projects, and information are maintained at:
+
+### **[@botsgalaxy](https://github.com/botsgalaxy)**
+
+<br>
+
+[![Visit Main Profile](https://img.shields.io/badge/Main%20Profile-botsgalaxy-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/botsgalaxy)
+
+<br>
+
+---
+
+### Quick Links
+
+- 📱 Telegram: [@primeakash](https://t.me/primeakash)
+- 💼 LinkedIn: [Nasir Hossain Akash](https://linkedin.com/in/nasirhossainakash)
+- 🌐 Website: [BotsGalaxy.com](https://botsgalaxy.com)
+- 📧 Email: admin@botsgalaxy.com
+
+---
+
+<br>
+
+**🔗 [Click here to visit my main GitHub profile →](https://github.com/botsgalaxy)**
+
+</div>
